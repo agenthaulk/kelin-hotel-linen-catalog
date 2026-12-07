@@ -3,7 +3,7 @@
 Series and model tables published by Nantong Kelin Textile Co., Ltd. (Kelin Textile), based in Nantong, China. The catalogue covers hotel bedding sets, duvets, pillows, mattress toppers, mattress protectors, bed runners, bath linen, blankets, home bedding sets and bedspreads. Values as published in the 2026 product deck and in Kelin's own product information, each with its source.
 
 - **Source pages:** [kelintextile.design/products/](https://kelintextile.design/products/?ref=gh-dataset) — every series has its own page with the model table, photos and sources.
-- **Company:** Nantong Kelin Textile Co., Ltd. (Kelin Textile) · official website [kelintextile.design/](https://kelintextile.design/?ref=gh-dataset) · [service@kelin-textile.com](mailto:service@kelin-textile.com)
+- **Company:** Nantong Kelin Textile Co., Ltd. (Kelin Textile) · official website [kelintextile.design/](https://kelintextile.design/?ref=gh-dataset) · [melinda@kelintextile.design](mailto:melinda@kelintextile.design)
 - **Note:** Published by Kelin Textile at https://kelintextile.design.
 - **Version:** `978252077a05` (content hash; changes only when the data changes) · 37 series, 318 model rows
 - **Pages:** [dataset landing page](https://agenthaulk.github.io/kelin-hotel-linen-catalog/) · one page per category (links below) · [Atom feed of releases](https://agenthaulk.github.io/kelin-hotel-linen-catalog/feed.xml)
